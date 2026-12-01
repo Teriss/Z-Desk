@@ -25,7 +25,7 @@
     <Resource Include="Assets\ZDesk.ico" />
     <EmbeddedResource Include="$(IntermediateOutputPath)ZDeskWatchdog.exe"
                       LogicalName="ZDesk.Native.ZDeskWatchdog.exe" />
-    <PackageReference Include="ZXingCpp" Version="0.5.3" />
+    <PackageReference Include="ZXingCpp" Version="0.5.4" />
     <PackageReference Include="HtmlAgilityPack" Version="1.13.0" />
   </ItemGroup>
 
